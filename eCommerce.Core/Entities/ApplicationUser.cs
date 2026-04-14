@@ -1,0 +1,13 @@
+using System;
+using eCommerce.Core.DTO;
+
+namespace eCommerce.Core.Entities;
+
+public class ApplicationUser
+{
+    public Guid UserId { get; set; }
+    public string? Email { get; set; }
+    public string? Password { get; set; }
+    public string? PersonName { get; set; }
+    public GenderOptions Gender { get; set; }
+}

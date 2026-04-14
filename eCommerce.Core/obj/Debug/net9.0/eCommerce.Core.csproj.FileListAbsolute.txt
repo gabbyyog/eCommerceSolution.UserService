@@ -1,0 +1,12 @@
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/bin/Debug/net9.0/eCommerce.Core.deps.json
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/bin/Debug/net9.0/eCommerce.Core.dll
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/bin/Debug/net9.0/eCommerce.Core.pdb
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/eCommerce.Core.csproj.AssemblyReference.cache
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/eCommerce.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/eCommerce.Core.AssemblyInfoInputs.cache
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/eCommerce.Core.AssemblyInfo.cs
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/eCommerce.Core.csproj.CoreCompileInputs.cache
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/eCommerce.Core.dll
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/refint/eCommerce.Core.dll
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/eCommerce.Core.pdb
+/Users/opeyemifalade/Desktop/Microservice/eCommerceSolution.UserService/eCommerce.Core/obj/Debug/net9.0/ref/eCommerce.Core.dll
